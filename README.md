@@ -16,6 +16,8 @@ Dentre os arquivos e pastas presentes na raiz do projeto, definem-se:
 
 - README.md: arquivo que serve como guia e explicação geral sobre o projeto (o mesmo que você está lendo agora).
 
+### Link Video
+https://youtu.be/PtDoeBidi-8
 
 # Análise Preditiva do Rendimento de Safras Agrícolas
 
