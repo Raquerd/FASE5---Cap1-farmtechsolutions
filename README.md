@@ -111,12 +111,23 @@ São Paulo - 6.22 USD
 Virginia do norte - 4.11 USD
 
 ## 7. Como Executar o Projeto
-**Pré-requisitos:**
+### Pré-requisitos:
 
-- Ter Python 3 e as bibliotecas listadas na seção 2 instaladas. pip install pandas scikit-learn matplotlib seaborn
+- Ter Python 3 e as bibliotecas listadas na seção 2 instaladas.
+  
+### Execução:
+**Instalação das libs**
+- pip install pandas scikit-learn matplotlib seaborn
 
-**Execução:**
+**Scripts**
 
 - Certifique-se de que os arquivos .ipynb e .csv estejam na mesma pasta.
 
-- Abra e execute as células do notebook DaviFerreira_rm562274_ml_fase4.ipynb ou LaisKurahashi_rm562155_pbl_fase4.ipynb em um ambiente Jupyter.
+- Abra a script **LaisKurahashi_rm562155_pbl_fase4.ipynb**.
+- Certifique-se de que os diretórios estão devidamente configurados, pois as scripts possuem padrões utilizados na maquina local dos colaboradores.
+
+- Execute a script **LaisKurahashi_rm562155_pbl_fase4.ipynb** em um ambiente Jupyter.
+
+- Após executar a script **LaisKurahashi_rm562155_pbl_fase4.ipynb**, será gerado um arquivo nomeado como "Dataset_tratado.csv" na pasta assets (importante configurar os diretórios)
+
+- Abra e execute as células do notebook DaviFerreira_rm562274_ml_fase4.ipynb em um ambiente Jupyter.
